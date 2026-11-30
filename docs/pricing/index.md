@@ -72,7 +72,7 @@ Not edits: the automatic fix of an image under your threshold (it is part of the
 
 **Free**: adding products and importing feeds, reading the look of a photo, cleaning your label photo, placing the label on an image, saving a version from the editor, checking an image with [Verify image](/compliance#verify-an-image), exports and transfers to Google Drive.
 
-**Standard delivery** costs less: still lifes made at 1K in Reica's batch are 20% off, 25% from 100 still lifes, 30% from 300, 33% from 1,000.
+**Standard delivery** costs less: still lifes made at 1K in Reica's batch are 20% off, 25% from 100 still lifes, 30% from 300.
 
 **Refunds**: a batch sets aside its whole price when it starts, so it cannot stop half way for lack of credits. Each image is paid from it as it starts. What an image did not use goes back when the batch ends, and the credits of any image that fails are returned. A high-resolution version that does not match the approved image, or changes the text on the label, is not kept and is refunded.
 
