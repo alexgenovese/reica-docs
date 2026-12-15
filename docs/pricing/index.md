@@ -17,6 +17,8 @@ Reica is paid with credits. Each plan gives you credits every month and sets wha
 | Credits a month | 50 | 140 | 360 |
 | Products per batch | 10 | 50 | 100 |
 | Brand profiles | 1 | 3 | 10 |
+| Labels in the library | 3 | 6 | 12 |
+| Saved fashion models | 3 | 10 | Unlimited |
 | Still life quality | 1K | 1K and 2K | 1K, 2K and 4K |
 | High-resolution versions of approved shots | | 2K | 2K and 4K |
 | Included edits a month | 10 | 25 | 30 |
@@ -50,6 +52,7 @@ The exact cost is always shown before you start, on the Generate button or in th
 | Still life at 2K | 3 |
 | Still life at 4K | 4.5 |
 | On-model photo (always 1K) | 4 |
+| A new [fashion model](/catalog/models) (four previews and the full length) | 10 |
 | Try again on a shot that failed | The price of the shot |
 | An edit of a shot (see below) at 1K | 1 |
 | An edit of a 2K still life | 1.5 |
@@ -68,9 +71,9 @@ Each plan includes edits every calendar month (the table above: 10, 25 and 30). 
 
 Not edits: the automatic fix of an image under your threshold (it is part of the image), the length and fit that Reica applies on its own to an on-model photo, and trying again on a shot that failed.
 
-[Placing the label](/catalog/review#place-the-label) on an image is free. Sewing it into a 2K version is an edit: one included edit or 1.5 credits, given back if Reica keeps the flat label.
+[The label](/catalog/review#place-the-label) is included: Reica sews it into the still life and its 2K and 4K versions, and again each time you move it, at no extra cost. A new label in the [brand profile](/catalog/brand-profiles#labels) is free while the month's free ones last; after that it takes one included edit or costs 1.5 credits, shown before you add it.
 
-**Free**: adding products and importing feeds, reading the look of a photo, cleaning your label photo, placing the label on an image, saving a version from the editor, checking an image with [Verify image](/compliance#verify-an-image), exports and transfers to Google Drive.
+**Free**: adding products and importing feeds, reading the look of a photo, cleaning your label photo, placing and moving the label on an image, saving a version from the editor, checking an image with [Verify image](/compliance#verify-an-image), exports and transfers to Google Drive.
 
 **Standard delivery** costs less: still lifes made at 1K in Reica's batch are 20% off, 25% from 100 still lifes, 30% from 300.
 

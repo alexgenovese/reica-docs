@@ -89,5 +89,5 @@ An approved still life or on-model photo can get a 2K or 4K version for print, z
 - **The 4K is made from the 2K.** Make the 2K first: the 4K button waits for it ("The 4K is made from the 2K version. Make the 2K first.").
 - **Checked against the approved image.** Reica compares the new version with the approved image. If it drew something else (a different background, a faded garment, a second collar), it tries once more; if that fails too, the version is not kept and your credits are refunded: "The high-resolution version did not match the approved image, so it was not kept. Your credits were refunded."
 - **The words on the garment are checked too.** If the version changes the text on the label, it is refused the same way and refunded. See [Validation](/catalog/validation#the-words-on-the-garment).
-- **The label.** If you [placed the label](/catalog/review#place-the-label), the 2K gets it. **Add the label to the 2K** sews it into the neck as an edit.
+- **The label.** If the shot has a [label](/catalog/review#place-the-label), Reica sews it into the 2K and the 4K too, included in the version. Turn off **Add the label to the 2K and 4K** to leave it out.
 - **Price.** See [Pricing](/pricing#what-things-cost).

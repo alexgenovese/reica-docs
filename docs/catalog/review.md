@@ -56,16 +56,29 @@ To change light, colour or crop by hand, **Open in editor** (<kbd>E</kbd>). What
 
 ## Place the label
 
-When a product has a [label photo](/catalog/add-products#the-label-photo), its front still life is made without the label, and you say where it goes. In the side panel, under High resolution, the **Label** section offers **Place the label** (**Move the label** once placed). It is free, and it is offered on the front still life only.
+When a product has a label, from its own [label photo](/catalog/add-products#the-label-photo) or from the [labels of the brand profile](/catalog/brand-profiles#labels), Reica sews it into the neck of the **front still life** on its own. You do not have to place anything. It is included in the shot.
 
-1. Choose **Place the label**. Reica shows the neck, enlarged, with a dashed zone.
-2. Drag the box to where the label sits, inside the neck. Drag its corner to resize it. The box cannot leave the zone.
-3. Or pick a size: **Small**, **Medium** or **Large**, which are 4%, 7% and 10% of the garment's width. Resizing the box by hand makes it your own size.
-4. Choose **Save**.
+**What Reica does**
 
-Reica lays the label you chose, [your photo or the cleaned one](/catalog/add-products#the-label-photo), flat on the image, with the fabric's light and the collar's shadow. This image gets it at once. Saving makes a **new version** that waits for your review. The text on a label is only readable when the label is big enough: under a certain width the dialog says "At this size its text cannot be read, even in 2K."
+1. If the shop photo's label was copied into the neck, Reica removes it first.
+2. It places your label just under the neck seam.
+3. It sews the label into the photo, so it follows the fabric and the light, and checks the result. If the sewn label does not pass, the placed label stays and the **Label** section says why.
 
-**On the 2K version.** The 2K is made without the label, and Reica lays it on after the checks, in the same box. In the High resolution section, **Add the label to the 2K** goes further: the label is sewn into the neck, so it follows the fabric. That is an edit, so it uses one of your included edits or costs the Edit price at 2K (see [Pricing](/pricing#edits)). If the sewn label comes out at a different size, Reica keeps the flat label instead and gives the edit back. The 4K is made from the 2K and keeps what it has.
+The sewn image comes as a **new version** that waits for your review. When the inside of the neck is not visible in the photo, Reica adds no label; you can still place it yourself.
+
+**Move the label.** In the side panel, the **Label** section offers **Move the label** (**Place the label** when there is none yet).
+
+1. Reica shows the neck, enlarged. Drag the box to where the label goes, or drag its corner to resize it. It stays inside the neck.
+2. Or pick a size: **Small**, **Medium** or **Large**, which are 4%, 7% and 10% of the garment's width. Under a certain width the dialog says "At this size its text cannot be read, even in 2K."
+3. Choose **Save**. The window stays open and shows each step. You can close it: the work goes on, and it also shows under **In progress** in the sidebar.
+
+Reica sews the label again after every move, at no cost.
+
+**On an earlier version.** Select a version in the strip and the button names it, for example **Move the label on V4**. That version becomes the shot's image, then the label goes on it. If you close the window without saving, the shot goes back to the version it had.
+
+**When the old label does not come off.** Reica adds nothing over it and says why. Choose **Remove it again**: Reica tries up to three times per image, the first automatic one included. After the third, **Add the label over it** places your label on top of the old one.
+
+**On the 2K and 4K versions.** They get the label too, sewn in and included in the version. To leave it out, turn off **Add the label to the 2K and 4K** in the High resolution section.
 
 **Changing the image afterwards.** Fix with AI, a note or a quick fix on an image that has the label works on the image without it; when the change is done, Reica puts the label back in the same box, free, as a further version.
 
@@ -92,6 +105,8 @@ The colour comparison needs an approved front still life. Without one the editor
 Every attempt is kept. The **Versions** strip under the image shows V1, V2 and so on, with their time and score. Click a version to compare it with the current one, or the photo to compare with the original.
 
 A new version can come out worse. You can approve an earlier version (it becomes the shot's image), or make it current without approving it.
+
+**Delete a version.** Point at a version and choose the bin in its corner, then **Move to Trash**. You can restore it from the Trash for 30 days. If it was the current version, the newest other one becomes the shot's image. Credits already spent are not refunded. Two versions cannot be deleted: the only version of a shot, and the one the current version's label was placed on.
 
 ## Starting point of a three-quarter view
 
