@@ -49,7 +49,7 @@ You can also skip it and choose **Set it up yourself**.
 
 On-model photos show a model wearing the product. Choose:
 
-- **Model**: from the catalog of models, each shown full length, because build and height change how a garment falls. The same model wears every product of a batch; a product can pick another model on its own page.
+- **Model**: from the catalog of models, or [one you created](/catalog/models), each shown full length, because build and height change how a garment falls. The same model wears every product of a batch; a product can pick another model on its own page.
 - **Poses**
 
 | Group | Poses |
@@ -65,6 +65,14 @@ On-model photos are made at 1K. Once one is approved you can make a 2K or 4K ver
 ## Default outfits
 
 What the model wears with your products, one outfit per category: a top, a bottom, outerwear and footwear, picked from your Library. Reica fills the rest from your own collection. A product's own outfit, or a change made for one batch, always wins.
+
+## Labels
+
+A brand has the same label on many products, so you add it once. In **Labels**, choose **+ Add a label** and upload a close-up, or take one already on a product, free. Reica cleans it, then you pick the label for each category: T-shirt, Tank top, Shirt, Sweater, Jacket, Blazer and Long dress. One label per category.
+
+Products of that category get the label sewn into the neck of their front still life, at no extra cost. A label photo on the product itself always wins. See [Place the label](/catalog/review#place-the-label).
+
+You can keep 3 labels with Basic, 6 with Growth and 12 with Pro. The page says how many new ones are free this month and what the next one costs.
 
 ## Quality check
 

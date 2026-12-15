@@ -11,6 +11,7 @@ const sidebars = {
         { type: 'doc', id: 'catalog/index', label: 'How the catalog works' },
         { type: 'doc', id: 'catalog/add-products', label: 'Add products' },
         { type: 'doc', id: 'catalog/brand-profiles', label: 'Brand profiles' },
+        { type: 'doc', id: 'catalog/models', label: 'Models' },
         { type: 'doc', id: 'catalog/generate', label: 'Generate' },
         { type: 'doc', id: 'catalog/validation', label: 'Validation' },
         { type: 'doc', id: 'catalog/review', label: 'Review' },
