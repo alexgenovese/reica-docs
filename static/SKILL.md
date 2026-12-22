@@ -1,6 +1,6 @@
 ---
 name: reica-api
-description: Use when a task needs catalog product photos made by reica from code or an agent: upload products, start generations or batches, review shots and download the approved images through the reica API.
+description: "Use when a task needs catalog product photos made by reica from code or an agent: upload products, start generations or batches, review shots and download the approved images through the reica API."
 ---
 
 # reica API

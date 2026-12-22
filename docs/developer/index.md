@@ -61,7 +61,7 @@ To receive a signed test event, choose **Send test** on an endpoint, or call `PO
 
 1. **Check your key** with `GET /account`: it is free and shows your balance and limits.
 2. **Use the [API Reference](/api-reference).** Paste your key and choose **Test Request** on any call. Uploads, products, imports, estimates, reviews, downloads and webhook tests spend no credits.
-3. **Price a run before you start it.** `POST /estimate` takes the same body as `POST /generations` and `POST /batches` and answers the price and the products that would be skipped, without starting anything. On the reference page, those two calls ask you to confirm before they are sent.
+3. **Price a run before you start it.** `POST /estimate` takes the same body as `POST /batches` (`productIds`, also for one product) and answers the price and the products that would be skipped, without starting anything. On the reference page, those two calls ask you to confirm before they are sent.
 4. **Start small.** Make your first generation with one product and one shot (`shotKeys`), and read it until it is `completed`.
 5. **Test your webhook receiver** with `POST /webhooks/{id}/test`, and check that it verifies `Reica-Signature` on the raw body.
 6. **Retry safely.** Send a request again with the same `Idempotency-Key`: the answer comes back with `Idempotent-Replayed: true`, and nothing runs twice.
