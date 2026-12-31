@@ -11,7 +11,9 @@ You can generate one product from its page, or many products at once in a batch.
 
 ![A product page: photos and coverage on the left, still-life and on-model shots in the middle](/img/catalog/product-page.jpg)
 
-The middle of the product page shows **Shots**: what this product has and what it could have, for still life and on-model. Each product starts with Front and Back; the other angles and poses are under **More angles** and **More poses**.
+The middle of the product page shows **Shots**: what this product has and what it could have, for still life and on-model. The angles and poses of its brand profile come first; the others are under **More angles** and **More poses**.
+
+**Complete the set.** A band above the shots says how much of the profile's set is made, for example "1 of 5 images made". **Add the missing images** puts the rest in Your images. It starts nothing and costs nothing until you choose Generate. On-model poses wait for an approved front. To change which images belong to the set, choose **Change the set**, which opens the brand profile.
 
 1. Click the shots that are missing. They join **Your images** on the right.
 2. Check the setup. Each row says what it is set to now and opens its options:
@@ -43,7 +45,7 @@ Pick products from your folders, seasons and collections (**+** adds a whole fol
 
 Pick the profile. Every product gets the same shots, and a summary shows what they will be: angles, background, light, shadow, margin, format, quality, poses and the quality threshold. You can change the on-model outfits for this batch only.
 
-The table lists each product with its category, coverage and shots. A product that cannot be made yet says why: no front photo, no category, already generating, its angles already approved, or its on-model shots waiting for an approved front.
+The table lists each product with its category, coverage and shots. A product that cannot be made yet says why: no front photo, no category, already generating, its angles already approved, its on-model shots waiting for an approved front, or no close photo for the [fabric close-up](/catalog/brand-profiles#fabric-close-up).
 
 ### 3. Delivery and start
 
@@ -83,7 +85,7 @@ When the batch is finished, a **Quality check** panel lists the images still und
 
 ## High resolution
 
-An approved still life or on-model photo can get a 2K or 4K version for print, zoom and campaigns: from the shot's Download menu or the High resolution section in Review. It is drawn again with finer fabric detail, is ready in about a minute and does not go back to review. Each one is a new image in your Library.
+An approved still life or on-model photo, except a fabric close-up, can get a 2K or 4K version for print, zoom and campaigns: from the shot's Download menu or the High resolution section in Review. It is drawn again with finer fabric detail, is ready in about a minute and does not go back to review. Each one is a new image in your Library.
 
 - **From an approved shot.** The shot must be approved first. The 2K comes with the Growth and Pro plans, the 4K with Pro.
 - **The 4K is made from the 2K.** Make the 2K first: the 4K button waits for it ("The 4K is made from the 2K version. Make the 2K first.").

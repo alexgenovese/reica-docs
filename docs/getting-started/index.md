@@ -16,11 +16,13 @@ The shortest way to your first approved catalog image: one product, its front st
 
 Reica makes a thumbnail and detects the category. No credits are used yet.
 
+Not sure about your photo? [Photo audit](/catalog/photo-audit) tells you what to fix, free.
+
 No photo at hand? In **Import feed**, choose **Use sample feed** to get six garments to try with.
 
 ## 2. Check the brand profile
 
-Your account starts with a brand profile: a white backdrop with front, back and three-quarter views. To make it yours, open **Brand profiles**, choose **Edit** and set the backdrop, light, format and margin. The fastest way is **Match the look of a photo**: give it a catalog photo you like and Reica fills in the settings.
+Your account starts with a brand profile: a white backdrop with front, back and three-quarter views. To make it yours, open **Brand profiles**, choose **Edit** and set the backdrop, light, format and margin. The fastest way is **Set from photos**, under Studio: give it 3 to 5 photos you like and Reica fills in the settings. If you set your look when you created the account, it is already there.
 
 More: [Brand profiles](/catalog/brand-profiles).
 
@@ -43,4 +45,5 @@ On the product page, the approved shot's menu has **Download PNG**. For many pro
 ## Next
 
 - Approved front? Make the on-model photos: they start from it. See [Generate](/catalog/generate).
+- A question while you work? Choose **Help** in the sidebar and ask it, in your language.
 - A whole collection? Run a [batch](/catalog/generate#many-products-a-batch).

@@ -21,6 +21,8 @@ The image Reica makes is only as faithful as the photo it starts from. Reica sho
 
 Reica removes everything that is not the product: the hanger, the table, the wall.
 
+To check one photo before you add it, use [Photo audit](/catalog/photo-audit). It is free.
+
 ## Upload photos
 
 In **Products**, choose **Add products**. The sheet has three steps.

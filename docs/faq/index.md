@@ -37,6 +37,14 @@ A still life shows the product alone on your backdrop. An on-model photo shows a
 
 With a [brand profile](/catalog/brand-profiles): backdrop, light, shadow, format and margin are set once and used for every product. Use a batch to apply it to many products at once.
 
+### Can I use my own poses?
+
+Yes. Reica reads the pose from a photo, you adjust it and test it on your model. See [Your own poses](/catalog/brand-profiles#your-own-poses).
+
+### Can shoppers see the fabric up close?
+
+Yes, with the [fabric close-up](/catalog/brand-profiles#fabric-close-up). It is made from a close photo of your product, so the weave is the real one.
+
 ### What if an image is not faithful to my product?
 
 Every image is checked against your photo and fixed once automatically when it scores under your threshold. In Review you can reject it, or mark the spots to change and regenerate. See [Validation](/catalog/validation) and [Review](/catalog/review).
@@ -83,9 +91,9 @@ No. The check, and one automatic fix when an image falls under your threshold, a
 
 ## Data
 
-### Is the photo I use to match a look kept?
+### Are the photos I use for my look or for a pose kept?
 
-No. Reica reads it and does not store it.
+No. Reica reads them and does not store them. The same goes for [Photo audit](/catalog/photo-audit).
 
 ### Who is responsible for the rights to my photos?
 
