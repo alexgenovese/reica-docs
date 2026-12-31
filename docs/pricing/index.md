@@ -52,6 +52,8 @@ The exact cost is always shown before you start, on the Generate button or in th
 | Still life at 2K | 3 |
 | Still life at 4K | 4.5 |
 | On-model photo (always 1K) | 4 |
+| [Fabric close-up](/catalog/brand-profiles#fabric-close-up) (always 1K) | 2 |
+| Test shot of [your own pose](/catalog/brand-profiles#your-own-poses) | 2 |
 | A new [fashion model](/catalog/models) (four previews and the full length) | 10 |
 | Try again on a shot that failed | The price of the shot |
 | An edit of a shot (see below) at 1K | 1 |
@@ -73,11 +75,11 @@ Not edits: the automatic fix of an image under your threshold (it is part of the
 
 [The label](/catalog/review#place-the-label) is included: Reica sews it into the still life and its 2K and 4K versions, and again each time you move it, at no extra cost. A new label in the [brand profile](/catalog/brand-profiles#labels) is free while the month's free ones last; after that it takes one included edit or costs 1.5 credits, shown before you add it.
 
-**Free**: adding products and importing feeds, reading the look of a photo, cleaning your label photo, placing and moving the label on an image, saving a version from the editor, checking an image with [Verify image](/compliance#verify-an-image), exports and transfers to Google Drive.
+**Free**: adding products and importing feeds, reading your look from photos, reading a pose from a photo, [Photo audit](/catalog/photo-audit), cleaning your label photo, placing and moving the label on an image, saving a version from the editor, checking an image with [Verify image](/compliance#verify-an-image), exports and transfers to Google Drive.
 
 **Standard delivery** costs less: still lifes made at 1K in Reica's batch are 20% off, 25% from 100 still lifes, 30% from 300.
 
-**Refunds**: a batch sets aside its whole price when it starts, so it cannot stop half way for lack of credits. Each image is paid from it as it starts. What an image did not use goes back when the batch ends, and the credits of any image that fails are returned. A high-resolution version that does not match the approved image, or changes the text on the label, is not kept and is refunded.
+**Refunds**: a batch sets aside its whole price when it starts, so it cannot stop half way for lack of credits. Each image is paid from it as it starts. What an image did not use goes back when the batch ends, and the credits of any image that fails are returned. A test shot whose pose did not come out right is refunded. A high-resolution version that does not match the approved image, or changes the text on the label, is not kept and is refunded.
 
 ## Questions
 

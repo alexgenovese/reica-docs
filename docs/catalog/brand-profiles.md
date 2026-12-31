@@ -1,6 +1,6 @@
 ---
 title: Brand profiles
-description: Set the look of your catalog once - backdrop, light, shadow, format, margin, angles, model, outfits and the quality threshold.
+description: Set the look of your catalog once - backdrop, light, shadow, format, margin, angles, poses, model, outfits and the quality threshold.
 ---
 
 # Brand profiles
@@ -9,15 +9,18 @@ A brand profile is the look of your catalog, decided once. Every product generat
 
 Open **Brand profiles** in the sidebar, then **New profile** or **Edit**.
 
-![The brand profile editor: Still life with Match the look of a photo, the angles and the still-life setup](/img/catalog/brand-profile.jpg)
+## Set your look from photos
 
-## Match the look of a photo
+The quickest start: give Reica 3 to 5 photos whose look you like, from your shop or a shoot. In a few seconds it reads the backdrop, light, shadow, format and margin they share, and sets up the profile with them.
 
-The quickest start: in the Still life section, choose **Choose a photo** and give Reica a catalog photo whose look you like, yours or a reference. In a few seconds it reads the background, shadow, reflection, light, angle, format and margin, and fills them in.
+You find it in two places:
 
-It is free and the photo is not kept. Reica lists what it applied and what it did not carry over, with the reason: props, a surface, a person or a colour grade cannot be reproduced. **Undo** puts the profile back as it was.
+- when you create your account, as the **Your look** step, which you can skip;
+- in a brand profile, under **Studio**, with **Set from photos**.
 
-You can also skip it and choose **Set it up yourself**.
+Three photos are the minimum, because one photo does not tell your look from a one-off. Where the photos disagree, for example on the backdrop, Reica asks you which one to use. It also lists what it did not carry over, such as props or a person. In the editor, **Undo** puts the profile back as it was.
+
+It is free. The photos are read once and not kept.
 
 ## Still life
 
@@ -28,6 +31,16 @@ You can also skip it and choose **Set it up yourself**.
 | Main | Front, Back |
 | Sides | Left side, Right side, Three-quarter left, Three-quarter right |
 | From above | Top, High angle |
+| Fabric | Fabric close-up |
+
+### Fabric close-up
+
+A close-up of the weave or knit, so a shopper can judge the material. Reica finds the sharpest, cleanest area of fabric in the product's own photo and makes the image from that area only, so the texture is the real one.
+
+- **It needs a close photo.** Photos taken from far away do not show the threads. The product then says **Needs a close photo of the fabric**: add one in the **Detail** slot. Fill the frame with about a hand's width of fabric, in daylight from the side, with no flash.
+- **You can move the area.** On the product page, choose **Move the area** and drag the frame on the photo. The change is for that generation only.
+- **In a batch**, a product without a close enough photo is left out of the close-up and is not charged for it. Its other images are made as usual.
+- **Cost.** 2 credits, always at 1K. It has no 2K or 4K version. Clothing only.
 
 **Backdrop and light**
 
@@ -58,9 +71,26 @@ On-model photos show a model wearing the product. Choose:
 | Closer | Relaxed, Three-quarter, Profile, Close-up, Over the shoulder |
 | Seated | Seated |
 
+- **Your poses**: poses you add yourself, see [below](#your-own-poses).
+
 - **Setup**: backdrop, gradient and light (Soft front, Top, Left 45°, Right 45°), ratio and margin. The floor shadow comes from the photo itself, consistent with the light.
 
 On-model photos are made at 1K. Once one is approved you can make a 2K or 4K version of it.
+
+### Your own poses
+
+Bring the pose your brand is known for. In a brand profile, under **On-model**, find **Your poses** and choose **Add a pose**.
+
+1. **Photo.** Add a photo of one person with the whole pose in view, or start from a Reica pose. Reica reads the body, the legs, each hand, where the model looks and how much is in the frame. Reading is free. The photo is not kept, and the person in it never appears in your shots.
+2. **Adjust the pose.** Change any of the six choices. A figure follows them, and a note says which garments the pose suits.
+3. **Test and save.** Make one test shot on your model for 2 credits. If the pose does not come out right, the credits come back. When you like it, give it a name and **Save pose**.
+
+A saved pose works in every brand profile, batch and product of your account. A shot made with it costs the same as any other on-model photo.
+
+- **What Reica cannot make:** poses that need a chair or something to lean on, and kneeling, lying or jumping. It offers the closest poses instead.
+- **Skipped garments:** a pose framed to the hips is skipped for trousers, and one with a hand on the chest for tops and jackets.
+- **Limits:** 30 saved poses per account and 20 tests a day.
+- **Remove a pose:** it is no longer offered, but the profiles that already use it keep it, and so do the shots.
 
 ## Default outfits
 

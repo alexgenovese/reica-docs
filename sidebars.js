@@ -9,6 +9,7 @@ const sidebars = {
       collapsed: false,
       items: [
         { type: 'doc', id: 'catalog/index', label: 'How the catalog works' },
+        { type: 'doc', id: 'catalog/photo-audit', label: 'Photo audit' },
         { type: 'doc', id: 'catalog/add-products', label: 'Add products' },
         { type: 'doc', id: 'catalog/brand-profiles', label: 'Brand profiles' },
         { type: 'doc', id: 'catalog/models', label: 'Models' },

@@ -14,6 +14,7 @@ Choose the kind of request, tell us what you need, and send it. A person on the 
 ## Before you write
 
 - **Is Reica up?** The [status page](https://status.getreica.com) shows the app, the image generation and the database, and any incident in progress.
+- **Ask in the app.** **Help** in the sidebar answers from these docs, in your language, and can take you to the right page. The answers are automatic and can be wrong. It reads nothing of your account.
 - **Is it in the docs?** See the [FAQ](/faq), and the page of the step you are on in the Catalog section.
 - **An image that does not match?** Look at its quality check in [Review](/catalog/review): it often says what is wrong, and [Request changes](/catalog/review#ask-for-a-change) can fix it in one pass.
 - **A failed image?** Its credits come back on their own. Try again from the shot's card.
